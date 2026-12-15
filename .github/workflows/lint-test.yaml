@@ -21,7 +21,7 @@ jobs:
       - name: Set up Helm
         uses: azure/setup-helm@v5
         with:
-          version: v3.16.3
+          version: v3.22.2
 
       - uses: actions/setup-python@v6
         with:
@@ -72,7 +72,7 @@ jobs:
       - name: Set up Helm
         uses: azure/setup-helm@v5
         with:
-          version: v3.16.3
+          version: v3.22.2
 
       - name: Install helm-unittest plugin
         run: helm plugin install https://github.com/helm-unittest/helm-unittest --version 0.7.2
@@ -101,7 +101,7 @@ jobs:
       - name: Set up Helm
         uses: azure/setup-helm@v5
         with:
-          version: v3.16.3
+          version: v3.22.2
 
       - name: Install kubeconform
         run: |
@@ -166,7 +166,7 @@ jobs:
       - name: Set up Helm
         uses: azure/setup-helm@v5
         with:
-          version: v3.16.3
+          version: v3.22.2
 
       - uses: actions/setup-python@v6
         with:
