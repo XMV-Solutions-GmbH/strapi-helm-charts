@@ -38,9 +38,9 @@
     "@rushstack/node-core-library": {
       "ajv": ">=8.18.0"
     },
-    "ws": ">=8.20.1",
+    "ws": ">=8.23.4",
     "webpack-bundle-analyzer": {
-      "ws": "^7.5.11"
+      "ws": "^7.5.16"
     },
     "qs": ">=6.15.2",
     "shell-quote": ">=1.12.0",
