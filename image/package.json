@@ -42,7 +42,7 @@
     "webpack-bundle-analyzer": {
       "ws": "^7.5.16"
     },
-    "qs": ">=6.15.2",
+    "qs": ">=6.16.1",
     "shell-quote": ">=1.12.0",
     "esbuild": ">=0.28.1",
     "tmp": ">=0.2.7",
