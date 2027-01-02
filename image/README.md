@@ -22,7 +22,7 @@ ghcr.io/xmv-solutions-gmbh/strapi:<tag>
 |---|---|
 | Base | `node:22-alpine` |
 | Runtime libs | `vips` (sharp dependency for image processing) |
-| Strapi | v5 (`@strapi/strapi: ~5.46.1`) + `pg`, `react`, `styled-components` |
+| Strapi | v5 (`@strapi/strapi: ~5.68.0`) + `pg`, `react`, `styled-components` |
 | User | non-root `node` (uid/gid 1000) |
 | WORKDIR | `/app` |
 | Port | `1337` |
