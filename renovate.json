@@ -1,0 +1,6 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "description": "The image builds on Node 22 with npm 10: lock files written by npm 11 fail in npm ci. Renovate merges by itself instead of GitHub, because GitHub waits only for the required checks and the image build is not one of them.",
+  "constraints": { "npm": "<11" },
+  "platformAutomerge": false
+}
