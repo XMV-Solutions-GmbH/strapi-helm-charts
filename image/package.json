@@ -10,9 +10,9 @@
     "strapi": "strapi"
   },
   "dependencies": {
-    "@strapi/strapi": "~5.46.1",
-    "@strapi/plugin-users-permissions": "~5.46.1",
-    "@strapi/provider-upload-aws-s3": "~5.46.1",
+    "@strapi/strapi": "~5.68.0",
+    "@strapi/plugin-users-permissions": "~5.68.0",
+    "@strapi/provider-upload-aws-s3": "~5.68.0",
     "strapi-plugin-sso": "1.0.8",
     "pg": "^8.11.3",
     "react": "^18.0.0",
@@ -21,7 +21,7 @@
     "styled-components": "^6.0.0"
   },
   "devDependencies": {
-    "@strapi/typescript-utils": "~5.46.1",
+    "@strapi/typescript-utils": "~5.68.0",
     "@types/node": "^20.14.0",
     "better-sqlite3": "^9.4.3",
     "typescript": "^5.4.5"
@@ -30,7 +30,7 @@
     "uuid": "strapi-helm-charts-base"
   },
   "engines": {
-    "node": ">=18.0.0 <=22.x.x",
+    "node": ">=22.0.0 <=22.x.x",
     "npm": ">=6.0.0"
   },
   "overrides": {
@@ -48,9 +48,8 @@
     "tmp": "^0.2.7",
     "js-yaml": "^3.15.3",
     "markdown-it": "^14.5.0",
-    "tar": "^7.5.19",
+    "tar": "^8.2.4",
     "nodemailer": "^8.0.11",
-    "undici": "^6.29.2",
     "axios": "^1.23.0",
     "handlebars": "^4.7.10",
     "sanitize-html": "^2.19.0"
