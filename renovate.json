@@ -8,6 +8,11 @@
       "description": "Held until the step to Strapi 5.68 is tested on a copy of a real database (#132).",
       "matchPackageNames": ["@strapi/**"],
       "allowedVersions": "<5.47.0"
+    },
+    {
+      "description": "1.0.9 and later need Strapi 5.48.",
+      "matchPackageNames": ["strapi-plugin-sso"],
+      "allowedVersions": "<1.0.9"
     }
   ]
 }
